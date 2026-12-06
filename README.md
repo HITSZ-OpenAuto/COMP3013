@@ -1,22 +1,20 @@
 # COMP3013 - 编译原理
 <!-- TOML-META: repo_type="normal" -->
 
-COMP3013 - 编译原理课程资料。
-
 ## 授课教师
 
 <!-- TOML-LECTURERS: part="items" -->
 - 李旭涛
-  <!-- TOML-ITEM: id="review-李旭涛-1" has_author="true" -->
+  <!-- TOML-ITEM: id="review-李旭涛-1" -->
   - 很有激情的老师，上课很负责，对课程内容也很熟悉，少数可以抛开PPT直接板书的老师。很为学生考虑。会在课前准时发PPT，PPT做的很细致。上课最前几分钟会安排课前回顾。如果认真听讲的话，基本上不需要课下花时间就能弄清楚课程。
   - 老师很照顾学生，基本上不管上课、作业、实验还是考试，都会想办法让大家过的轻松一点。
 
-## 在线资源
-<!-- TOML-SECTION: title="在线资源" -->
+## 网络资源
+<!-- TOML-SECTION: title="网络资源" -->
 
-<!-- TOML-ITEM: id="item-在线资源-1" -->
+<!-- TOML-ITEM: id="item-网络资源-1" -->
 
-- [B站辅助视频](https://www.bilibili.com/video/BV1ft4y1X7p6)：MOOC 对通过考试有一定帮助
+- [B站辅助视频](https://www.bilibili.com/video/BV1ft4y1X7p6)
 - [形式语言与自动机MOOC](https://www.icourse163.org/course/HIT-1206319802)：强推
 - [编译原理MOOC](https://www.icourse163.org/course/HIT-1002123007)
 
@@ -36,8 +34,6 @@ COMP3013 - 编译原理课程资料。
 > 1. 2019级起，《形式语言与自动机》拆分成单独的一门课
 > 2. 2020 级和 2021 级的回忆版试题可供参考
 
-MOOC 对通过考试有一定帮助。
-
 ## 关于实验
 <!-- TOML-SECTION: title="关于实验" -->
 
@@ -51,3 +47,10 @@ MOOC 对通过考试有一定帮助。
 
 > 后续：
 > 新版的实验给出了代码框架（语言为Java），在代码框架的基础上完成实验。
+
+## 学习建议
+<!-- TOML-SECTION: title="学习建议" -->
+
+<!-- TOML-ITEM: id="item-学习建议-1" -->
+
+MOOC 对通过考试有一定帮助。
