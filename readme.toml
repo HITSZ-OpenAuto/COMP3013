@@ -1,7 +1,7 @@
 course_name = "编译原理"
 course_code = "COMP3013"
 repo_type = "normal"
-description = "COMP3013 - 编译原理课程资料。"
+description = ""
 
 [lecturers]
 
@@ -13,14 +13,13 @@ content = """
 很有激情的老师，上课很负责，对课程内容也很熟悉，少数可以抛开PPT直接板书的老师。很为学生考虑。会在课前准时发PPT，PPT做的很细致。上课最前几分钟会安排课前回顾。如果认真听讲的话，基本上不需要课下花时间就能弄清楚课程。
 老师很照顾学生，基本上不管上课、作业、实验还是考试，都会想办法让大家过的轻松一点。
 """
-author = { name = "", link = "", date = "" }
 
 [[sections]]
-title = "在线资源"
+title = "网络资源"
 
 [[sections.items]]
 content = """
-- [B站辅助视频](https://www.bilibili.com/video/BV1ft4y1X7p6)：MOOC 对通过考试有一定帮助
+- [B站辅助视频](https://www.bilibili.com/video/BV1ft4y1X7p6)
 - [形式语言与自动机MOOC](https://www.icourse163.org/course/HIT-1206319802)：强推
 - [编译原理MOOC](https://www.icourse163.org/course/HIT-1002123007)
 """
@@ -40,8 +39,6 @@ content = """
 >
 > 1. 2019级起，《形式语言与自动机》拆分成单独的一门课
 > 2. 2020 级和 2021 级的回忆版试题可供参考
-
-MOOC 对通过考试有一定帮助。
 """
 
 [[sections]]
@@ -58,3 +55,9 @@ content = """
 > 后续：
 > 新版的实验给出了代码框架（语言为Java），在代码框架的基础上完成实验。
 """
+
+[[sections]]
+title = "学习建议"
+
+[[sections.items]]
+content = "MOOC 对通过考试有一定帮助。"
